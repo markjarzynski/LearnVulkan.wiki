@@ -6,9 +6,9 @@ Linux
 
 ### Arch Linux
 
-1. Install the Vulkan Installable Client Driver (ICD) Loader:
+1. Install the Vulkan Installable Client Driver (ICD) Loader and the Vulkan Headers
     ```
-    pacman -S vulkan-icd-loader
+    pacman -S vulkan-icd-loader vulkan-headers
     ```
 2. Install the correct Vulkan driver for your GPU:
     ```
